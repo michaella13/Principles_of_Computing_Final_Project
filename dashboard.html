@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cancer Insights Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      padding-top: 70px;
+      background-color: #fff0f5;
+    }
+
+    .navbar-custom {
+      background-color: #ff6f91;
+    }
+    .navbar-custom .nav-link {
+      color: #fff;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #ffe1e6;
+    }
+
+    .section-title {
+      margin-top: 50px;
+      margin-bottom: 20px;
+      color: #ff4d6d;
+    }
+
+    .insight {
+      background-color: #ffe6f0;
+      padding: 15px;
+      border-left: 5px solid #ff4d6d;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      color: #6b2d5c;
+    }
+
+    iframe, embed {
+      width: 100%;
+      height: 500px;
+      border: none;
+      border-radius: 5px;
+      margin-bottom: 40px;
+    }
+
+    .figure-row {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+      margin-bottom: 3rem;
+    }
+
+    .figure-row .figure {
+      flex: 2;
+    }
+
+    .figure-row .insight {
+      flex: 1;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 992px) {
+      .figure-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Cancer Insights</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Dashboard</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- INTRODUCTION -->
+<section id="introduction">
+  <h2 class="section-title">Dashboard Overview</h2>
+  <p>
+    This dashboard explores global and regional cancer patterns with a focus on breast
+    and cervical cancer incidence, mortality, and prevention through screening.
+    By examining trends across countries, regions, age groups, and screening behaviors,
+    the visualizations highlight how early detection and access to healthcare shape
+    cancer outcomes.
+  </p>
+  <p>
+    The analysis begins with a global overview of cancer burden, then narrows to breast
+    and cervical cancer trends, followed by regional and age-specific screening patterns.
+    Together, these figures illustrate how prevention and screening efforts are critical
+    to reducing avoidable cancer deaths.
+  </p>
+</section>
+
+<!-- GLOBAL OVERVIEW -->
+<section id="overview">
+  <h2 class="section-title">Global Overview</h2>
+
+  <p>
+    The global overview provides context for understanding how cancer burden varies
+    across countries and regions. Differences in reported incidence and mortality
+    reflect disparities in detection, reporting systems, population age structures,
+    and access to healthcare.
+  </p>
+
+  <embed src="./cancer_map_div_only.html" type="text/html"  />
+
+  <div class="insight">
+    <p><strong>Insight:</strong> Global cancer prevalence varies widely.</p>
+    <p><strong>Insight:</strong> Wealthier countries report higher cancer burden due to better detection and older populations.</p>
+    <p><strong>Insight:</strong> Lower rates in developing countries may reflect underreporting and limited diagnostic capacity.</p>
+  </div>
+
+  <embed src="./cancer_incidents_div.html" type="text/html" height="700" width="1000"/>
+
+  <div class="insight">
+    <p><strong>Insight:</strong> Breast and thyroid cancers are common, but mortality is comparatively lower due to early detection.</p>
+    <p><strong>Insight:</strong> Liver, pancreatic, and oesophageal cancers show high mortality relative to incidence.</p>
+    <p><strong>Insight:</strong> Breast cancer is the most common cancer in women worldwide.</p>
+    <p><strong>Insight:</strong> Cervical cancer remains highly preventable through vaccination and screening.</p>
+  </div>
+</section>
+
+
+<p>
+  Building on the global patterns, the following section focuses specifically on breast
+  and cervical cancer, two diseases that differ substantially in incidence, mortality,
+  and preventability.
+</p>
+
+
+<section id="trends">
+  <h2 class="section-title">Breast and Cervical Cancer (Incidence vs Mortality)</h2>
+
+  <p>
+    Comparing incidence and mortality reveals important differences in survival outcomes.
+    Larger gaps suggest effective screening and treatment, while smaller gaps indicate
+    later diagnosis and poorer prognosis.
+  </p>
+
+  <div class="figure-row">
+    <div class="figure">
+      <embed src="./fig1.html" type="text/html"  height="700" width="1000"/>
+    </div>
+    <div class="insight">
+      <p><strong>Insight:</strong> Breast cancer has the highest incidence among women in the US</p>
+      <p><strong>Insight:</strong> Its mortality is lower compared to its incidence suggesting better treatment or screening</p>
+      <p><strong>Insight:</strong> Despite improved survival rates, breast cancer remains a leading cause of cancer-related deaths due to its high overall prevalence.</p>
+    </div>
+  </div>
+
+  <div class="figure-row">
+    <div class="figure">
+      <embed src="./fig2.html" type="text/html" height="700" width="1000" />
+    </div>
+    <div class="insight">
+      <p><strong>Insight:</strong> Cervical cancer has a lower incidence compared to breast cancer, but its mortality remains relatively high, indicating poorer survival outcomes.</p>
+      <p><strong>Insight:</strong> Cervical cancer Mortality and Incidence occurs at a younger age(40s-50s)</p>
+      <p><strong>Insight:</strong> The smaller gap between incidence and mortality suggests that many cervical cancer cases are diagnosed at later stages, when treatment is less effective.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERVICAL CANCER -->
+<section>
+  <h2 class="section-title">Cervical Cancer: Regional Patterns and Screening</h2>
+
+  <p>
+    Cervical cancer is largely preventable through HPV vaccination and routine screening,
+    yet it continues to cause substantial morbidity and mortality. Regional variation
+    highlights disparities in access to preventive care.
+  </p>
+
+  <embed src="./fig4.html" type="text/html" height="700" width="1000"/>
+
+  <div class="insight">
+  <p><strong>Insight:</strong> North America accounts for a larger share of cervical cancer cases (16.4%) compared to Latin America (9%), reflecting differences in detection, population structure, and healthcare access.</p>
+  <p><strong>Insight:</strong> The lower reported proportion of cases in Latin America may partly reflect underdiagnosis rather than a lower true disease burden.</p>
+  <p><strong>Insight:</strong> Regional differences in cervical cancer incidence are closely linked to access to preventive services, particularly routine screening.</p>
+  <p><strong>Insight:</strong> Cervical cancer most commonly affects women aged 30–49, making screening coverage in this age group especially important for reducing regional disparities.</p>
+  <p>The following figure focuses on cervical cancer screening participation among women aged 30–49 in North America and Latin America to better explain these incidence patterns.</p>
+</div>
+
+  <p>
+    The following figure examines cervical cancer screening participation among women
+    aged 30–49 in North America and Latin America.
+  </p>
+
+  <embed src="./fig3.html" type="text/html" height="700" width="1000"/>
+
+  <div class="insight">
+  <p><strong>Insight:</strong> Cervical cancer screening among women aged 30–49 is relatively high when measured as screening at any point in a woman’s lifetime, but participation declines sharply when considering screening within the last 5, 3, and 1 year.</p>
+  <p><strong>Insight:</strong> This decline suggests that while many women have been screened at least once, regular and up-to-date screening is less consistent, which may limit early detection.</p>
+  <p><strong>Insight:</strong> Haiti and Guyana show the lowest screening coverage across all time frames, indicating significant barriers to sustained preventive care.</p>
+  <p><strong>Insight:</strong> In contrast, Barbados demonstrates the highest screening rates, highlighting the impact of stronger healthcare infrastructure and organized screening programs.</p>
+  <p><strong>Insight:</strong> Because cervical cancer incidence peaks among women aged 30–49, maintaining regular screening in this age group is critical to reducing preventable cases and deaths.</p>
+</div>
+
+<p>
+  The following figure compares the Population Attributable Fraction (PAF) of cervical cancer
+  between North America and Latin America. PAF represents the proportion of cases that can be
+  attributed to known and potentially preventable risk factors. Comparing PAF across regions
+  helps illustrate differences in risk exposure, detection, and the potential impact of
+  prevention and screening efforts.
+</p>
+
+
+  <embed src="./fig6.html" type="text/html" height="700" width="1000"/>
+
+  <div class="insight">
+  <p><strong>Insight:</strong> The Population Attributable Fraction (PAF) is higher in North America than in Latin America, indicating that a larger proportion of cervical cancer cases in North America can be linked to measurable and preventable risk factors.</p>
+  <p><strong>Insight:</strong> The lower PAF observed in Latin America may reflect underdiagnosis or incomplete identification of risk factors rather than a lower true burden of preventable disease.</p>
+  <p><strong>Insight:</strong> Differences in PAF between regions highlight how access to screening and risk-factor detection influences the ability to attribute cancer cases to preventable causes.</p>
+  <p><strong>Insight:</strong> A higher PAF suggests greater potential impact of prevention strategies, emphasizing the importance of consistent screening and early intervention.</p>
+  <p><strong>Insight:</strong> These regional differences reinforce the need to strengthen screening and prevention efforts, particularly among women aged 30–49, where cervical cancer occurrence is highest.</p>
+</div>
+
+
+<!-- US PAP TEST -->
+<p>
+  Examining screening behavior within the United States reveals further variation
+  at the state level, reflecting differences in healthcare access and public health outreach.
+</p>
+
+<embed src="./fig5.html" type="text/html" height="700" width="1000" />
+
+<div class="insight">
+  <p><strong>Insight:</strong> Pap test screening rates in the United States vary substantially by state, indicating uneven access to or utilization of preventive healthcare services.</p>
+  <p><strong>Insight:</strong> Pennsylvania shows the highest screening rate in 2020, slightly above 90%, suggesting strong participation in routine cervical cancer screening.</p>
+  <p><strong>Insight:</strong> Nebraska has the lowest screening rate, in the low 70% range, highlighting potential gaps in preventive care or healthcare access.</p>
+  <p><strong>Insight:</strong> These state-level disparities persist despite national screening guidelines, emphasizing the importance of localized public health efforts.</p>
+  <p><strong>Insight:</strong> Given that cervical cancer most commonly occurs among women aged 30–49, improving Pap test uptake in lower-performing states could substantially reduce preventable cases.</p>
+</div>
+</section>
+
+
+<section>
+  
+ 
+<embed src="./fig7.html" type="text/html" height="700" width="1000"/>
+
+  <div class="insight">
+  <p><strong>Insight:</strong> Black non-Hispanic women have the highest Pap test screening rate at 82.3%, indicating strong participation in cervical cancer prevention efforts within this group.</p>
+  <p><strong>Insight:</strong> American Indian/Alaska Native women show a significantly lower screening rate at 75.3%, which may reflect barriers to access, including geographic isolation and healthcare disparities.</p>
+  <p><strong>Insight:</strong> Hispanic women have a screening rate of 74.7%, highlighting potential gaps in healthcare access and education despite significant public health efforts to increase screening in this group.</p>
+  <p><strong>Insight:</strong> White non-Hispanic women have a screening rate of 77.6%, showing moderate participation but still leaving room for improvement in reducing disparities across racial and ethnic groups.</p>
+  <p><strong>Insight:</strong> These variations in screening rates underscore the need for targeted interventions to address racial and ethnic disparities in healthcare access and cervical cancer prevention efforts.</p>
+</div>
+
+</section>
+
+
+
+
+<!-- CONCLUSION -->
+<section id="conclusion">
+  <h2 class="section-title">Key Takeaways</h2>
+  <p>
+    Across global, regional, and local levels, this dashboard highlights the critical
+    role of screening and early detection in improving cancer outcomes.
+  </p>
+  <p>
+    Many cervical cancer cases and deaths are preventable. Strengthening screening
+    programs—especially for women aged 30–49—can lead to significant public health gains.
+  </p>
+</section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

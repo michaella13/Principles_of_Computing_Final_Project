@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cancer Insights for Women</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Navbar colors */
+    .navbar-custom {
+      background-color: #ff6f91; /* soft pink */
+    }
+    .navbar-custom .nav-link {
+      color: #fff;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #ffe1e6;
+    }
+
+    /* Carousel captions */
+    .carousel-caption {
+      background-color: rgba(255, 255, 255, 0.7);
+      color: #ff4d6d;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Section styling */
+    .intro-section {
+      padding: 60px 20px;
+      background-color: #fff0f5; /* very light pink */
+      text-align: center;
+    }
+    .intro-section h1 {
+      color: #ff4d6d;
+      margin-bottom: 20px;
+    }
+    .intro-section p {
+      color: #6b2d5c;
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto 30px;
+    }
+    .btn-dashboard {
+      background-color: #ff4d6d;
+      color: #fff;
+      font-weight: bold;
+    }
+    .btn-dashboard:hover {
+      background-color: #ff6f91;
+      color: #fff;
+    }
+    /* Make carousel full viewport height */
+.carousel-inner, .carousel-item, .carousel-img {
+  height: 100vh;
+}
+
+.carousel-img {
+  object-fit: cover; /* image fills the carousel area */
+}
+
+.carousel-caption {
+  bottom: 20%;
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #ff4d6d;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Cancer Insights</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#intro">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<!-- Carousel -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://plus.unsplash.com/premium_photo-1666264200751-f2fd98360800?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0" 
+           class="d-block w-100 carousel-img" alt="Women Health">
+      <div class="carousel-caption d-md-block">
+        <h5>Understanding Cancer Trends</h5>
+        <p>Explore the latest global data and insights on cancer prevalence and prevention.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0" 
+           class="d-block w-100 carousel-img" alt="Cancer Screening">
+      <div class="carousel-caption d-md-block">
+        <h5>Screening Saves Lives</h5>
+        <p>Learn about disparities in screening and how early detection can make a difference.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1676313125237-cacf3e880dc2?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0" 
+           class="d-block w-100 carousel-img" alt="Research">
+      <div class="carousel-caption d-md-block">
+        <h5>Research and Awareness</h5>
+        <p>Understand the risk factors and trends that affect women worldwide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- Intro Section -->
+<section id="intro" class="intro-section">
+  <h1>Welcome to Cancer Insights for Women</h1>
+  <p>This website is dedicated to sharing global cancer trends, screening participation, and risk factors with a focus on women’s health. Our goal is to provide clear, visual insights for researchers, healthcare professionals, policymakers, and women seeking to learn more about prevention and early detection.</p>
+  <a href="dashboard.html" class="btn btn-dashboard btn-lg">Explore the Dashboard</a>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
